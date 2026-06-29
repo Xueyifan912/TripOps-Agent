@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.eggs/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# Frontend
+node_modules/
+*.tsbuildinfo
+.vite/
+/package-lock.json
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE and local tooling
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.agents/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite3
